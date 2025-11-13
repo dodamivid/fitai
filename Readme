@@ -1,0 +1,59 @@
+# FitAI Trainer – Backend (Node.js + Express + MySQL)
+
+Este es el backend oficial de **FitAI Trainer**, una aplicación multiplataforma que genera rutinas inteligentes con IA y gestiona el progreso físico del usuario.
+
+---
+
+## 🚀 Tecnologías principales
+- Node.js + Express
+- MySQL (IONOS Hosting)
+- JWT Authentication
+- OpenAI API (función: generador de rutinas)
+- Capacitor (Android + iOS)
+- Ionic + React (Frontend)
+- REST API
+- CORS configurado
+- Dotenv para manejo de variables de entorno
+
+---
+
+## 📦 Funcionalidades principales del backend
+- Registro e inicio de sesión
+- JWT tokens (access + refresh)
+- Gestión de perfiles físicos
+- Generación de rutinas con IA
+- Guardado de rutinas (JSON) en MySQL
+- Histórico de rutinas generadas
+- Progreso (peso, cargas, fotos premium)
+- Sistema Premium (suscripciones)
+- Notificaciones push (expo/FCM)
+- Panel de administración
+- Logs y auditoría
+
+---
+
+## 🛢 Base de datos
+
+El proyecto utiliza **MySQL** con las siguientes tablas principales:
+
+- `users`
+- `user_profiles`
+- `routines`
+- `routine_days`
+- `routine_exercises`
+- `progress`
+- `progress_photos`
+- `subscriptions`
+- `payments`
+- `logs`
+
+El script completo de la base de datos se encuentra en:
+
+📁 `/db/fitai_db_schema.sql`
+
+---
+
+## 📁 Estructura del backend
+
+Cuando esté completo, la estructura será:
+
